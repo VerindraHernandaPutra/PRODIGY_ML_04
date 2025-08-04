@@ -1,6 +1,6 @@
 # PRODIGY_ML_04
 
-This repository holds the project for the second machine learning task of the Prodigy InfoTech internship.
+This repository holds the project for the fourth machine learning task of the Prodigy InfoTech internship.
 
 ## Execution Environment
 
